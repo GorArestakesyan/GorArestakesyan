@@ -62,4 +62,8 @@ export interface Project {
   outcome?: string;
   links?: { label: string; href: string }[];
   stack?: string[];
+  /** Screenshot file names in src/assets/projects, without the .webp extension. */
+  shots?: string[];
+  /** phone: tall store screenshots; web: one desktop browser capture. */
+  shotKind?: "phone" | "web";
 }

@@ -1,11 +1,5 @@
-import { Fragment, useState, type CSSProperties, type PointerEvent } from "react";
+import { Fragment, type CSSProperties } from "react";
 import { highlights, personalInfo, stack } from "../data/cvData";
-import avatarAvif400 from "../assets/avatar-400.avif";
-import avatarAvif800 from "../assets/avatar-800.avif";
-import avatarWebp400 from "../assets/avatar-400.webp";
-import avatarWebp800 from "../assets/avatar-800.webp";
-import avatarJpg400 from "../assets/avatar-400.jpg";
-import avatarJpg800 from "../assets/avatar-800.jpg";
 import { trackClick } from "../analytics";
 import CareerTrace from "./CareerTrace";
 import SignalField from "./SignalField";
@@ -25,30 +19,7 @@ function Stat({ value, suffix, label, i }: (typeof highlights)[number] & { i: nu
   );
 }
 
-// The photo card is tall, so the square image is shown at roughly its height.
-const PHOTO_SIZES = "(max-width: 560px) 100vw, (max-width: 960px) 50vw, 540px";
-
-/** Tilts the photo card toward the cursor and moves a soft glare with it. */
-function tilt(e: PointerEvent<HTMLDivElement>) {
-  if (e.pointerType !== "mouse") return;
-  const el = e.currentTarget;
-  const r = el.getBoundingClientRect();
-  const px = (e.clientX - r.left) / r.width;
-  const py = (e.clientY - r.top) / r.height;
-  el.classList.add("is-tilting");
-  el.style.transform = `perspective(900px) rotateX(${(0.5 - py) * 10}deg) rotateY(${(px - 0.5) * 12}deg) scale(1.015)`;
-  el.style.setProperty("--gx", `${px * 100}%`);
-  el.style.setProperty("--gy", `${py * 100}%`);
-}
-
-function untilt(e: PointerEvent<HTMLDivElement>) {
-  const el = e.currentTarget;
-  el.classList.remove("is-tilting");
-  el.style.transform = "";
-}
-
 export default function Hero() {
-  const [imageError, setImageError] = useState(false);
   const { name, title, intro, summary, contact, availability, workPreference, cvUrl } = personalInfo;
   const time = useLocalTime("Asia/Yerevan");
 
@@ -127,31 +98,6 @@ export default function Hero() {
               </a>
             </div>
           </div>
-        </div>
-
-        <div className="card photo" data-reveal style={{ "--d": 1 } as CSSProperties} onPointerMove={tilt} onPointerLeave={untilt}>
-          {!imageError ? (
-            <picture>
-              <source type="image/avif" srcSet={`${avatarAvif400} 400w, ${avatarAvif800} 800w`} sizes={PHOTO_SIZES} />
-              <source type="image/webp" srcSet={`${avatarWebp400} 400w, ${avatarWebp800} 800w`} sizes={PHOTO_SIZES} />
-              <img
-                src={avatarJpg800}
-                srcSet={`${avatarJpg400} 400w, ${avatarJpg800} 800w`}
-                sizes={PHOTO_SIZES}
-                alt={name}
-                width={800}
-                height={800}
-                fetchPriority="high"
-                decoding="async"
-                onError={() => setImageError(true)}
-              />
-            </picture>
-          ) : (
-            <span className="photo-fallback" aria-hidden="true">
-              GA
-            </span>
-          )}
-          <span className="photo-glare" aria-hidden="true" />
         </div>
 
         {highlights.map((h, i) => (
