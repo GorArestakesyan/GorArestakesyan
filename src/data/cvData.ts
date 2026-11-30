@@ -455,7 +455,7 @@ export const projects: Project[] = [
     shotKind: "phone",
     shots: ["moni-1", "moni-2", "moni-3"],
     status: "Live",
-    summary: "Crypto portfolio tracking app: assets, market performance and portfolio changes.",
+    summary: "Income and expense tracker: log spending in seconds, scan receipts into transactions and see daily, monthly and yearly stats.",
     links: [
       { label: "App Store", href: "https://apps.apple.com/us/app/moni-income-expense-tracker/id6740729952" },
       { label: "Google Play", href: "https://play.google.com/store/apps/details?id=lat.moni.app" },
