@@ -1,6 +1,6 @@
 <h1 align="center">Gor Arestakesyan</h1>
 <h3 align="center">Senior Frontend Engineer</h3>
-<p align="center">React, TypeScript, Next.js and React Native. Real-time web and mobile products, built to be fast.</p>
+<p align="center">React, TypeScript, Next.js and React Native. High-performance web and mobile applications, from architecture to release.</p>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="28" />

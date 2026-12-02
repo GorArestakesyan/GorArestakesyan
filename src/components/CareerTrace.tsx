@@ -1,4 +1,4 @@
-import type { CSSProperties } from "react";
+import { useEffect, useRef, type CSSProperties } from "react";
 import { experiences } from "../data/cvData";
 import type { YearMonth } from "../types";
 import { formatDuration } from "../utils/duration";
@@ -65,6 +65,14 @@ const ticks = Array.from({ length: lastYear - firstYear + 1 }, (_, i) => {
 });
 
 export default function CareerTrace() {
+  // On narrow screens the plot scrolls sideways; start at the recent end,
+  // where every row has a bar, instead of the sparse early years.
+  const scrollRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const el = scrollRef.current;
+    if (el) el.scrollLeft = el.scrollWidth;
+  }, []);
+
   return (
     <figure className="trace" aria-labelledby="trace-caption">
       <figcaption id="trace-caption" className="trace-caption">
@@ -75,7 +83,7 @@ export default function CareerTrace() {
           <span className="legend-swatch legend-side" /> Part-time
         </span>
       </figcaption>
-      <div className="trace-scroll">
+      <div className="trace-scroll" ref={scrollRef}>
         <div className="trace-plot">
           <div className="trace-axis" aria-hidden="true">
             {ticks.map((t) => (

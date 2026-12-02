@@ -15,9 +15,9 @@ export const personalInfo = {
   workPreference: "On-site or hybrid in Armenia, or remote for companies abroad.",
   cvUrl: "/Gor_Arestakesyan_CV.pdf",
   intro:
-    "I build real-time mobile and web products with React Native, React and TypeScript, and I make them fast.",
+    "I build high-performance web and mobile applications, from architecture to release.",
   summary:
-    "Six years of commercial work across React Native, React and Next.js. Lately that means live updates and in-app games for 1,000+ concurrent users, Mercure event layers that halved notification wait times, and the monitoring to keep it all healthy. I review code, mentor junior developers, and work closely with product and design.",
+    "Six years of commercial work across React Native, React and Next.js. Lately that means live updates and in-app games for 1,000+ concurrent users, Mercure event layers that halved notification wait times, and the monitoring to keep it all healthy. I mentor junior developers, set the bar for code quality, and partner closely with product and design.",
   contact: {
     email: "gorarestakesyan0@gmail.com",
     github: "https://github.com/GorArestakesyan",
@@ -39,9 +39,9 @@ export const experiences: Experience[] = [
     note: "React and React Native",
     achievements: [
       "Optimized performance of real-time features, including in-app games, for 1,000+ concurrent users.",
-      "Deliver features across the React web platform and mobile app, from Figma designs to production release.",
+      "Own features end to end across the React web platform and mobile app, from Figma designs to production release.",
       "Led development of a React Native app from scratch, now live on the App Store and Google Play; designed its navigation, state and API layer.",
-      "Review pull requests and mentor junior developers on React, TypeScript and code quality.",
+      "Mentor junior developers in React, TypeScript and code quality, and lead technical review of the team's pull requests.",
       "Integrated Firebase Crashlytics with Slack alerts for real-time crash monitoring and faster incident response.",
     ],
   },
@@ -167,7 +167,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     label: "Architecture and delivery",
-    items: ["Nx monorepos", "Yarn Workspaces", "Feature flags", "A/B testing", "Code review", "Mentoring"],
+    items: ["Nx monorepos", "Yarn Workspaces", "Feature flags", "A/B testing", "Technical leadership", "Mentoring"],
   },
   {
     label: "Tools",
@@ -218,6 +218,8 @@ export const projects: Project[] = [
   {
     tier: "featured",
     title: "Umolyot",
+    shotKind: "phone",
+    shots: ["umolyot-1", "umolyot-2", "umolyot-3", "umolyot-4"],
     company: "Koreez Ed Tech",
     status: "Live",
     summary:
@@ -228,7 +230,7 @@ export const projects: Project[] = [
       "VK ID and Yandex ID sign-in, plus native modules such as sound",
       "GitLab feature flags for A/B testing and remote rollout",
       "Released to the App Store, Google Play and RuStore, with Fastlane automating builds",
-      "Also took NestJS backend tasks",
+      "Contributed to the NestJS backend",
     ],
     stack: ["React Native", "TypeScript", "NestJS", "Fastlane", "GitLab feature flags", "VK ID", "Yandex ID", "Native modules"],
     links: [
@@ -240,6 +242,8 @@ export const projects: Project[] = [
   {
     tier: "featured",
     title: "Nutreva AI",
+    shotKind: "phone",
+    shots: ["nutreva-1", "nutreva-2", "nutreva-3", "nutreva-4"],
     company: "Nutreva AI",
     status: "Live",
     summary: "AI nutrition app: meal tracking, food scanning, calorie goals and a community feed.",
@@ -261,6 +265,8 @@ export const projects: Project[] = [
   {
     tier: "featured",
     title: "Koreez mobile app",
+    shotKind: "phone",
+    shots: ["koreez-1", "koreez-2", "koreez-3", "koreez-4"],
     company: "Koreez Ed Tech",
     status: "Live",
     summary: "React Native companion to the Koreez web platform, with real-time in-app games.",
@@ -279,10 +285,11 @@ export const projects: Project[] = [
     ],
   },
 
-  // Main projects, in pairs of similar size so the two-column grid stays even.
   {
-    tier: "main",
+    tier: "featured",
     title: "Saymoji",
+    shotKind: "phone",
+    shots: ["saymoji-1", "saymoji-2", "saymoji-3", "saymoji-4"],
     company: "Personal project",
     status: "Live",
     summary:
@@ -297,29 +304,19 @@ export const projects: Project[] = [
     stack: ["React Native", "Expo", "TypeScript", "Redux Toolkit", "Reanimated", "Gesture Handler", "React Navigation", "AsyncStorage"],
     links: [{ label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.saymoji.app" }],
   },
-  {
-    tier: "main",
-    title: "Real-money gaming app",
-    company: "ShellLogix",
-    status: "Private (NDA)",
-    summary: "React Native app where players complete missions, earn rewards and cash out real money.",
-    role: "Built the app's core flows in React Native.",
-    highlights: [
-      "Missions, gameplay flows and rewards",
-      "Cash-out flow for real-money winnings",
-      "KYC onboarding to verify player identity",
-      "Live updates over a Mercure real-time layer",
-    ],
-    stack: ["React Native", "TypeScript", "Mercure (SSE)", "KYC onboarding", "Cash-out payments"],
-  },
+
+  // Main projects: the two web platforms (with screenshots) first, then NDA work.
+  // An odd last card spans the full row.
   {
     tier: "main",
     title: "koreez.am",
+    shotKind: "web",
+    shots: ["koreezam-1"],
     company: "Koreez Ed Tech",
     status: "Live",
     summary:
       "Armenia's educational competitions platform for grades 1 to 12: registration, competitions, schedules and leaderboards.",
-    role: "Deliver features on the React web platform, from Figma designs to production release.",
+    role: "Own features on the React web platform end to end, from Figma designs to production release.",
     highlights: [
       "58,000+ students have taken part in Koreez competitions",
       "Competition registration, schedules and leaderboards",
@@ -347,11 +344,13 @@ export const projects: Project[] = [
   {
     tier: "main",
     title: "Koreez Teacher",
+    shotKind: "web",
+    shots: ["teacher-1"],
     company: "Koreez Ed Tech",
     status: "Live",
     summary:
       "Free platform where teachers assign homework from ready-made questions, share a link with the class and see results.",
-    role: "Deliver features on the React web platform, from Figma designs to production release.",
+    role: "Own features on the React web platform end to end, from Figma designs to production release.",
     highlights: [
       "150,000+ ready-made questions for grades 1 to 10",
       "Assign homework to a class in about 2 minutes",
@@ -379,6 +378,21 @@ export const projects: Project[] = [
       "Figma",
     ],
     links: [{ label: "Website", href: "https://teacher.koreez.am" }],
+  },
+  {
+    tier: "main",
+    title: "Real-money gaming app",
+    company: "ShellLogix",
+    status: "Private (NDA)",
+    summary: "React Native app where players complete missions, earn rewards and cash out real money.",
+    role: "Built the app's core flows in React Native.",
+    highlights: [
+      "Missions, gameplay flows and rewards",
+      "Cash-out flow for real-money winnings",
+      "KYC onboarding to verify player identity",
+      "Live updates over a Mercure real-time layer",
+    ],
+    stack: ["React Native", "TypeScript", "Mercure (SSE)", "KYC onboarding", "Cash-out payments"],
   },
   {
     tier: "main",
@@ -414,6 +428,8 @@ export const projects: Project[] = [
   {
     tier: "more",
     title: "Style DNA",
+    shotKind: "phone",
+    shots: ["styledna-1", "styledna-2", "styledna-3"],
     status: "Live",
     summary: "AI styling and color analysis app with outfit recommendations based on the user's appearance.",
     links: [
@@ -424,6 +440,8 @@ export const projects: Project[] = [
   {
     tier: "more",
     title: "Cadastre Mobile",
+    shotKind: "phone",
+    shots: ["cadastre-1", "cadastre-2", "cadastre-3"],
     status: "Live",
     summary: "Armenia's official cadastre app: property applications, ownership information and restrictions.",
     links: [
@@ -434,8 +452,10 @@ export const projects: Project[] = [
   {
     tier: "more",
     title: "Moni",
+    shotKind: "phone",
+    shots: ["moni-1", "moni-2", "moni-3"],
     status: "Live",
-    summary: "Crypto portfolio tracking app: assets, market performance and portfolio changes.",
+    summary: "Income and expense tracker: log spending in seconds, scan receipts into transactions and see daily, monthly and yearly stats.",
     links: [
       { label: "App Store", href: "https://apps.apple.com/us/app/moni-income-expense-tracker/id6740729952" },
       { label: "Google Play", href: "https://play.google.com/store/apps/details?id=lat.moni.app" },
