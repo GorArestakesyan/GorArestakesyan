@@ -31,7 +31,7 @@ export const experiences: Experience[] = [
   {
     id: "koreez",
     about: "Armenian ed-tech company: student competitions (koreez.am), a teacher platform and learning apps.",
-    title: "Software Engineer (React, React Native)",
+    title: "Software Engineer",
     company: "Koreez Ed Tech",
     location: "Yerevan, Armenia",
     period: "Feb 2026 – Present",
@@ -67,7 +67,7 @@ export const experiences: Experience[] = [
   {
     id: "shelllogix",
     about: "Software company; I worked on ESG, crypto and real-money gaming products.",
-    title: "Software Engineer (React, React Native)",
+    title: "Software Engineer",
     company: "ShellLogix",
     location: "Yerevan, Armenia",
     period: "Nov 2023 – Dec 2025",
