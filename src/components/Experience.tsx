@@ -4,7 +4,7 @@ import type { Experience as Role } from "../types";
 
 // e.g. "Nov 2023 – Dec 2025 · 2 yrs 2 mos"
 const periodWithDuration = (exp: Role) =>
-  `${exp.period} · ${formatDuration(exp.start, exp.end)}`;
+  exp.independent ? exp.period : `${exp.period} · ${formatDuration(exp.start, exp.end)}`;
 
 export default function Experience() {
   return (
@@ -45,7 +45,7 @@ export default function Experience() {
                     <h3 className="role-title">{exp.title}</h3>
                     <p className="role-company">
                       {exp.company}
-                      <span className="role-location">{exp.location}</span>
+                      {exp.location && <span className="role-location">{exp.location}</span>}
                     </p>
                   </div>
                   <div className="role-tags">
