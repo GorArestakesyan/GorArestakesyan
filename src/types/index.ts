@@ -7,7 +7,7 @@ export interface Experience {
   id: string;
   title: string;
   company: string;
-  location: string;
+  location?: string;
   period: string;
   start: YearMonth;
   /** Omitted for the current role. */
@@ -16,6 +16,8 @@ export interface Experience {
   about?: string;
   note?: string;
   partTime?: boolean;
+  /** Own work outside employment: only the year is known, so no duration and no trace bar. */
+  independent?: boolean;
   /** Role steps inside one company, drawn as child bars on the trace. */
   steps?: { title: string; short?: string; start: YearMonth; end: YearMonth }[];
   achievements: string[];

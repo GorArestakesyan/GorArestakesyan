@@ -33,7 +33,7 @@ type Bar = {
 };
 
 const bars: Bar[] = experiences
-  .slice()
+  .filter((exp) => !exp.independent)
   .reverse()
   .flatMap((exp) => {
     const main: Bar = {

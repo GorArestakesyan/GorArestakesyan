@@ -17,7 +17,7 @@ export const personalInfo = {
   intro:
     "I build high-performance web and mobile applications, from architecture to release.",
   summary:
-    "Six years of commercial work across React Native, React and Next.js. Lately that means live updates and in-app games for 1,000+ concurrent users, Mercure event layers that halved notification wait times, and the monitoring to keep it all healthy. I mentor junior developers, set the bar for code quality, and partner closely with product and design.",
+    "Software engineer with 6+ years shipping web and mobile products in TypeScript, React, React Native and Node.js. I own features end to end, from system design to release, and build AI-first with coding agents every day. Took Koreez, Umolyot, Saymoji and Cadastre Mobile from zero to production.",
   contact: {
     email: "gorarestakesyan0@gmail.com",
     github: "https://github.com/GorArestakesyan",
@@ -37,11 +37,12 @@ export const experiences: Experience[] = [
     period: "Feb 2026 – Present",
     start: "2026-02",
     achievements: [
-      "Optimized performance of real-time features, including in-app games, for 1,000+ concurrent users.",
-      "Own features end to end across the React web platform and mobile app, from Figma designs to production release.",
-      "Led development of a React Native app from scratch, now live on the App Store and Google Play; designed its navigation, state and API layer.",
-      "Mentor junior developers in React, TypeScript and code quality, and lead technical review of the team's pull requests.",
-      "Integrated Firebase Crashlytics with Slack alerts for real-time crash monitoring and faster incident response.",
+      "Led the Koreez React Native app from zero to both stores, with Idram and Telcell payments, EAS and Fastlane.",
+      "Built web features for koreez.am (58,000+ students in competitions) and Koreez Teacher (150,000+ questions).",
+      "Scaled real-time features and in-app games to 1,000+ concurrent users.",
+      "Shape product and system design for an AI lesson platform: LLM generation, AI review loops, voice narration.",
+      "Run an AI-native workflow: Claude Code and Codex agents, plus MCP links to Jira, Trello and Mixpanel.",
+      "Built Umolyot, a gamified learning app, in a team of 10: VK ID and Yandex ID sign-in, A/B tests, 3 stores.",
     ],
   },
   {
@@ -56,9 +57,9 @@ export const experiences: Experience[] = [
     partTime: true,
     note: "Part-time, alongside a full-time role",
     achievements: [
-      "Built live feed updates on a Mercure real-time event system, cutting notification wait times by about 50%.",
-      "Engineered real-time post creation with Supabase cron jobs, speeding up content updates by 40%.",
-      "Added subscription payments and promo codes via Apple Pay and Google Pay, plus feature flags for remote rollout.",
+      "Shipped AI food scanning and meal analysis, wiring in ML models for portion detection at 92%+ accuracy.",
+      "Launched subscriptions and promo codes with Apple Pay and Google Pay, simplifying checkout for users.",
+      "Automated post publishing with Supabase cron jobs, speeding up content updates by 40%.",
     ],
   },
   {
@@ -77,12 +78,11 @@ export const experiences: Experience[] = [
       { title: "Senior Frontend Engineer", short: "Senior Frontend", start: "2025-01", end: "2025-12" },
     ],
     achievements: [
-      "Implemented a Mercure-based real-time event layer for live updates, cutting notification wait times by about 50%.",
-      "Built responsive, reusable React and TypeScript UI components for an ESG metrics web platform in an Nx monorepo.",
-      "Introduced feature flags for remote feature control, speeding up rollout and testing cycles by about 30%.",
-      "Rolled out Firebase Analytics and Crashlytics across web and React Native projects.",
-      "Developed a crypto news and market data app with TypeScript, REST APIs and Apollo GraphQL.",
-      "Built a real-money gaming app in React Native: gameplay flows, rewards, cash-out and KYC onboarding.",
+      "Engineered a real-time event layer (Mercure, SSE) that cut notification wait times by about 50%.",
+      "Introduced feature flags for remote control, speeding up rollout and testing cycles by about 30%.",
+      "Built reusable React and TypeScript components for an enterprise ESG platform in an Nx monorepo.",
+      "Developed a crypto news and market data app for an international publisher with React Native and GraphQL.",
+      "Delivered missions, rewards, cash-out and KYC onboarding for a real-money gaming app.",
     ],
   },
   {
@@ -96,8 +96,8 @@ export const experiences: Experience[] = [
     end: "2023-10",
     note: "React and React Native",
     achievements: [
-      "Built real-time communication features with WebSocket APIs for enterprise web and mobile apps.",
-      "Developed interactive map and location-based features in agile teams.",
+      "Built Cadastre Mobile, Armenia’s official property app, from zero to live on the App Store and Google Play.",
+      "Built real-time WebSocket features, interactive maps and multiplayer games that work across several devices.",
     ],
   },
   {
@@ -110,14 +110,29 @@ export const experiences: Experience[] = [
     start: "2020-08",
     end: "2021-09",
     achievements: [
-      "Redesigned UI for multiple projects, increasing user task completion by 20%.",
-      "Integrated a color-matching algorithm for personalized style recommendations, increasing feature adoption by 30%.",
+      "Integrated a color-matching algorithm for style recommendations, lifting feature adoption by 30%.",
+    ],
+  },
+  {
+    id: "plainkind",
+    title: "Independent App Publisher",
+    company: "Plainkind",
+    period: "2026 – Present",
+    start: "2026-01",
+    independent: true,
+    achievements: [
+      "Designed, built and launched Saymoji on Google Play solo, with RevenueCat purchases, AdMob and Mixpanel.",
+      "Building Cartly, a mobile app for grocery price comparison and meal planning, on Supabase.",
     ],
   },
 ];
 
 // Sources: CV, Notion portfolio (skills + project stacks) and the previous site.
 export const skillGroups: SkillGroup[] = [
+  {
+    label: "AI",
+    items: ["AI agents (Claude Code, Codex)", "MCP integrations", "LLM product design", "Prompt engineering", "ML integration"],
+  },
   { label: "Languages", items: ["TypeScript", "JavaScript (ES6+)", "HTML5", "CSS3"] },
   {
     label: "Web",
@@ -142,7 +157,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     label: "Backend and services",
-    items: ["Firebase (Auth, Analytics, Crashlytics)", "Supabase", "NestJS", "Node.js", "PostgreSQL"],
+    items: ["Firebase (Auth, Analytics, Crashlytics)", "Supabase", "NestJS", "Node.js", "PostgreSQL", "AWS (S3)"],
   },
   {
     label: "Payments and sign-in",
@@ -188,7 +203,7 @@ export const languages: Language[] = [
 
 export const highlights = [
   { value: 1000, suffix: "+", label: "concurrent users on real-time features I optimized" },
-  { value: 50, suffix: "%", label: "shorter notification wait times with Mercure event layers" },
+  { value: 50, suffix: "%", label: "shorter notification wait times with a Mercure event layer" },
   { value: 6, suffix: "+", label: "years shipping React and React Native products" },
   { value: 2, suffix: "×", label: "promoted at ShellLogix in two years" },
 ];
@@ -254,7 +269,6 @@ export const projects: Project[] = [
       "Subscriptions and promo codes with Apple Pay and Google Pay",
       "Feature flags for remote rollout",
     ],
-    outcome: "About 50% shorter notification wait times",
     stack: ["React Native", "TypeScript", "Supabase", "Mercure (SSE)", "Apple Pay", "Google Pay", "Feature flags", "ML models"],
     links: [
       { label: "App Store", href: "https://apps.apple.com/us/app/nutreva-nutrition-companion/id6746819437" },
