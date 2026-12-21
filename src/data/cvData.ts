@@ -9,9 +9,9 @@ import type {
 
 export const personalInfo = {
   name: "Gor Arestakesyan",
-  title: "Senior Frontend Engineer",
+  title: "Software Engineer",
   location: "Yerevan, Armenia",
-  availability: "Open to React Native and frontend roles",
+  availability: "Open to software engineering roles",
   workPreference: "On-site or hybrid in Armenia, or remote for companies abroad.",
   cvUrl: "/Gor_Arestakesyan_CV.pdf",
   intro:
@@ -31,12 +31,11 @@ export const experiences: Experience[] = [
   {
     id: "koreez",
     about: "Armenian ed-tech company: student competitions (koreez.am), a teacher platform and learning apps.",
-    title: "Senior Frontend Engineer",
+    title: "Software Engineer (React, React Native)",
     company: "Koreez Ed Tech",
     location: "Yerevan, Armenia",
     period: "Feb 2026 – Present",
     start: "2026-02",
-    note: "React and React Native",
     achievements: [
       "Optimized performance of real-time features, including in-app games, for 1,000+ concurrent users.",
       "Own features end to end across the React web platform and mobile app, from Figma designs to production release.",
@@ -48,7 +47,7 @@ export const experiences: Experience[] = [
   {
     id: "nutreva",
     about: "US company building an AI nutrition and wellness app.",
-    title: "Senior Full Stack Engineer",
+    title: "Full Stack Developer",
     company: "Nutreva AI",
     location: "Chicago, IL (remote)",
     period: "Sep 2025 – Feb 2026",
@@ -65,7 +64,7 @@ export const experiences: Experience[] = [
   {
     id: "shelllogix",
     about: "Software company; I worked on ESG, crypto and real-money gaming products.",
-    title: "Senior Frontend Engineer",
+    title: "Software Engineer (React, React Native)",
     company: "ShellLogix",
     location: "Yerevan, Armenia",
     period: "Nov 2023 – Dec 2025",
@@ -89,7 +88,7 @@ export const experiences: Experience[] = [
   {
     id: "webex",
     about: "Enterprise web and mobile apps with real-time communication and maps.",
-    title: "Middle Frontend Engineer",
+    title: "Front End Engineer",
     company: "Webex Technologies",
     location: "Yerevan, Armenia",
     period: "Sep 2021 – Oct 2023",
@@ -104,7 +103,7 @@ export const experiences: Experience[] = [
   {
     id: "wearify",
     about: "Fashion-tech app with personalized style recommendations.",
-    title: "Junior React Native Developer",
+    title: "React Native Developer",
     company: "Wearify",
     location: "Yerevan, Armenia",
     period: "Aug 2020 – Sep 2021",

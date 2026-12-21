@@ -59,7 +59,7 @@ export default function Hero() {
               );
             })}
           </h1>
-          <p className="hero-role">{title} at Koreez Ed Tech</p>
+          <p className="hero-role">{title}</p>
           <p className="hero-intro">{intro}</p>
           <p className="hero-summary">{summary}</p>
           <div className="hero-actions">
