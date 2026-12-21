@@ -1,5 +1,5 @@
 <h1 align="center">Gor Arestakesyan</h1>
-<h3 align="center">Senior Frontend Engineer</h3>
+<h3 align="center">Software Engineer</h3>
 <p align="center">React, TypeScript, Next.js and React Native. High-performance web and mobile applications, from architecture to release.</p>
 
 <p align="center">
@@ -14,8 +14,8 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=gorarestakesyan&label=Profile%20views&color=0e75b6&style=flat" alt="GorArestakesyan" /> </p>
 
-- 💼 Currently a Senior Frontend Engineer at Koreez Ed Tech (Yerevan, Armenia)
-- 🌍 Open to React Native (first choice) and frontend roles: on-site or hybrid in Armenia, or remote for companies abroad
+- 💼 Currently a Software Engineer (Yerevan, Armenia)
+- 🌍 Open to software engineering roles: on-site or hybrid in Armenia, or remote for companies abroad
 - 👨‍💻 All of my projects are available [**here**](https://app.notion.com/p/gorarestakesyan/Gor-Arestakesyan-Portfolio-4248806d33598097b077c3e12f49bd63)
 - 📫 How to reach me:
   - **Gmail:** gorarestakesyan0@gmail.com
