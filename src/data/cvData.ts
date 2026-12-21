@@ -9,20 +9,20 @@ import type {
 
 export const personalInfo = {
   name: "Gor Arestakesyan",
-  title: "Software Engineer",
+  title: "Software Engineer | React, React Native & TypeScript",
   location: "Yerevan, Armenia",
   availability: "Open to software engineering roles",
   workPreference: "On-site or hybrid in Armenia, or remote for companies abroad.",
   cvUrl: "/Gor_Arestakesyan_CV.pdf",
   intro:
-    "I build high-performance web and mobile applications, from architecture to release.",
+    "I build web and mobile apps from zero to production, including Koreez, Umolyot, Saymoji and Cadastre Mobile.",
   summary:
-    "Software engineer with 6+ years shipping web and mobile products in TypeScript, React, React Native and Node.js. I own features end to end, from system design to release, and build AI-first with coding agents every day. Took Koreez, Umolyot, Saymoji and Cadastre Mobile from zero to production.",
+    "Software engineer with 6+ years building web and mobile products with TypeScript, React, React Native and Node.js. I work on the whole product, not only the code: design, payments, analytics and store launch.",
   contact: {
     email: "gorarestakesyan0@gmail.com",
     github: "https://github.com/GorArestakesyan",
     portfolio:
-      "https://app.notion.com/p/gorarestakesyan/Gor-Arestakesyan-Portfolio-4248806d33598097b077c3e12f49bd63",
+      "https://healthy-dry-c27.notion.site/Projects-Portfolio-Gor-Arestakesyan-2b48806d3359802181f2f1c0888d37fe",
     linkedin: "https://www.linkedin.com/in/gor-arestakesyan/",
   } satisfies Contact,
 };
@@ -37,12 +37,14 @@ export const experiences: Experience[] = [
     period: "Feb 2026 – Present",
     start: "2026-02",
     achievements: [
-      "Led the Koreez React Native app from zero to both stores, with Idram and Telcell payments, EAS and Fastlane.",
+      "Led the Koreez React Native app from zero to live on both stores: architecture, API layer, Idram and Telcell payments, EAS and Fastlane releases.",
       "Built web features for koreez.am (58,000+ students in competitions) and Koreez Teacher (150,000+ questions).",
-      "Scaled real-time features and in-app games to 1,000+ concurrent users.",
-      "Shape product and system design for an AI lesson platform: LLM generation, AI review loops, voice narration.",
-      "Run an AI-native workflow: Claude Code and Codex agents, plus MCP links to Jira, Trello and Mixpanel.",
+      "Optimized real-time features and in-app games for 1,000+ concurrent users.",
       "Built Umolyot, a gamified learning app, in a team of 10: VK ID and Yandex ID sign-in, A/B tests, 3 stores.",
+      "Help design an AI lesson platform: an LLM writes each lesson, another model reviews it, and a voice reads it out.",
+      "Redesigned teacher rewards, so reaching many students earns more than giving tasks to just one or two.",
+      "Work daily with Claude Code and Codex, and connect AI agents to Jira, Trello and Mixpanel through MCP.",
+      "Mentor engineers, take part in technical decisions and run hiring interviews.",
     ],
   },
   {
@@ -57,9 +59,9 @@ export const experiences: Experience[] = [
     partTime: true,
     note: "Part-time, alongside a full-time role",
     achievements: [
-      "Shipped AI food scanning and meal analysis, wiring in ML models for portion detection at 92%+ accuracy.",
-      "Launched subscriptions and promo codes with Apple Pay and Google Pay, simplifying checkout for users.",
-      "Automated post publishing with Supabase cron jobs, speeding up content updates by 40%.",
+      "Built AI food scanning and meal analysis, using ML models to recognize food and estimate portions.",
+      "Added subscriptions and promo codes with Apple Pay and Google Pay.",
+      "Automated scheduled post publishing with Supabase cron jobs.",
     ],
   },
   {
@@ -71,18 +73,13 @@ export const experiences: Experience[] = [
     period: "Nov 2023 – Dec 2025",
     start: "2023-11",
     end: "2025-12",
-    note: "Promoted twice: React Native Developer, then Frontend Developer, then Senior Frontend Engineer",
-    steps: [
-      { title: "React Native Developer", short: "RN", start: "2023-11", end: "2024-01" },
-      { title: "Frontend Developer", short: "Frontend Dev", start: "2024-01", end: "2025-01" },
-      { title: "Senior Frontend Engineer", short: "Senior Frontend", start: "2025-01", end: "2025-12" },
-    ],
+    note: "Promoted twice",
     achievements: [
-      "Engineered a real-time event layer (Mercure, SSE) that cut notification wait times by about 50%.",
-      "Introduced feature flags for remote control, speeding up rollout and testing cycles by about 30%.",
+      "Built real-time updates and notifications with Mercure (SSE), so users see changes without refreshing.",
+      "Introduced feature flags, so the team could turn features on or off without a new release.",
       "Built reusable React and TypeScript components for an enterprise ESG platform in an Nx monorepo.",
       "Developed a crypto news and market data app for an international publisher with React Native and GraphQL.",
-      "Delivered missions, rewards, cash-out and KYC onboarding for a real-money gaming app.",
+      "Built missions, rewards, cash-out and KYC onboarding for a real-money gaming app.",
     ],
   },
   {
@@ -110,18 +107,20 @@ export const experiences: Experience[] = [
     start: "2020-08",
     end: "2021-09",
     achievements: [
-      "Integrated a color-matching algorithm for style recommendations, lifting feature adoption by 30%.",
+      "Built a pocket stylist in React Native: it analyzes a user's colors and recommends styles that suit them.",
     ],
   },
   {
     id: "plainkind",
-    title: "Independent App Publisher",
+    about: "My own app brand.",
+    title: "Founder and Solo Engineer",
     company: "Plainkind",
     period: "2026 – Present",
     start: "2026-01",
     independent: true,
     achievements: [
-      "Designed, built and launched Saymoji on Google Play solo, with RevenueCat purchases, AdMob and Mixpanel.",
+      "Took Saymoji from idea to Google Play alone: product, design, code, privacy, store compliance and launch.",
+      "Added in-app purchases (RevenueCat), ads (AdMob) and analytics (Mixpanel).",
       "Building Cartly, a mobile app for grocery price comparison and meal planning, on Supabase.",
     ],
   },
@@ -131,79 +130,41 @@ export const experiences: Experience[] = [
 export const skillGroups: SkillGroup[] = [
   {
     label: "AI",
-    items: ["AI agents (Claude Code, Codex)", "MCP integrations", "LLM product design", "Prompt engineering", "ML integration"],
+    items: ["AI agents and LLM tools (Claude Code, Codex)", "MCP", "Prompt engineering", "ML model integration"],
   },
-  { label: "Languages", items: ["TypeScript", "JavaScript (ES6+)", "HTML5", "CSS3"] },
   {
-    label: "Web",
-    items: ["React", "Next.js (SSR, App Router)", "Vite", "Webpack", "PWA", "Responsive design", "i18next", "React Hook Form", "MathJax", "KaTeX"],
+    label: "Frontend",
+    items: ["TypeScript", "JavaScript", "React", "Next.js", "Redux Toolkit", "TanStack Query", "MobX", "Tailwind", "Material UI", "Vite", "Ant Design"],
   },
   {
     label: "Mobile",
-    items: [
-      "React Native",
-      "Expo",
-      "React Navigation",
-      "Reanimated",
-      "Gesture Handler",
-      "Native modules",
-      "Push notifications",
-      "Offline storage (AsyncStorage)",
-    ],
+    items: ["React Native", "Expo", "Reanimated", "Gesture Handler", "Native modules", "Push notifications", "EAS", "Fastlane", "Apple Pay", "Google Pay"],
   },
   {
-    label: "State and data",
-    items: ["Redux Toolkit", "RTK Query", "Redux", "TanStack Query", "Axios", "MobX", "Apollo GraphQL", "GraphQL", "REST", "WebSockets", "Mercure (SSE)"],
+    label: "Backend",
+    items: ["Node.js", "NestJS", "Supabase", "Firebase", "AWS (S3)", "GraphQL", "REST", "WebSockets", "Mercure", "PostgreSQL"],
   },
   {
-    label: "Backend and services",
-    items: ["Firebase (Auth, Analytics, Crashlytics)", "Supabase", "NestJS", "Node.js", "PostgreSQL", "AWS (S3)"],
-  },
-  {
-    label: "Payments and sign-in",
-    items: ["In-app payments", "Subscriptions", "Promo codes", "Apple Pay", "Google Pay", "Idram", "Telcell", "KYC onboarding", "VK ID", "Yandex ID"],
-  },
-  {
-    label: "Performance and monitoring",
-    items: ["Web Vitals", "Lazy loading", "Code splitting", "Chrome DevTools", "Sentry", "Firebase Crashlytics", "Google Analytics", "Slack alerts"],
-  },
-  {
-    label: "UI and design",
-    items: ["Ant Design", "Material UI", "Tailwind CSS", "Styled Components", "SCSS / CSS Modules", "Lottie", "Chart libraries", "Figma"],
-  },
-  {
-    label: "Testing",
-    items: ["Jest", "React Testing Library", "React Native Testing Library"],
-  },
-  {
-    label: "Release and CI/CD",
-    items: ["EAS", "Fastlane", "Mobile CI/CD", "CI/CD", "App Store", "Google Play", "RuStore"],
-  },
-  {
-    label: "Architecture and delivery",
-    items: ["Nx monorepos", "Yarn Workspaces", "Feature flags", "A/B testing", "Technical leadership", "Mentoring"],
-  },
-  {
-    label: "Tools",
-    items: ["Git", "GitHub", "GitLab", "Bitbucket", "Jira", "Postman", "ESLint"],
+    label: "Delivery",
+    items: ["CI/CD", "Nx monorepos", "Feature flags", "A/B testing", "Jest", "Testing Library", "Sentry", "Crashlytics", "Git", "Figma"],
   },
 ];
 
 export const education: Education[] = [
-  { degree: "Front End Engineering", institution: "Armenian Code Academy (ACA)", period: "Mar 2020 – Jun 2020" },
-  { degree: "Software Development", institution: "InnovaIT School", period: "Jul 2019 – Jan 2020" },
+  { degree: "Front End Engineering", institution: "Armenian Code Academy (ACA)", period: "2020" },
+  { degree: "Software Development", institution: "InnovaIT School", period: "2019 – 2020" },
   { degree: "Network Administration", institution: "Yerevan State College of Informatics (YSCI)", period: "2016 – 2019" },
 ];
 
 export const languages: Language[] = [
   { name: "Armenian", level: "Native" },
-  { name: "English", level: "B2, upper-intermediate" },
-  { name: "Russian", level: "B2, upper-intermediate" },
+  { name: "English", level: "B2" },
+  { name: "Russian", level: "B2" },
 ];
 
 export const highlights = [
   { value: 1000, suffix: "+", label: "concurrent users on real-time features I optimized" },
-  { value: 50, suffix: "%", label: "shorter notification wait times with a Mercure event layer" },
+  { value: 4, suffix: "", label: "apps from zero to production" },
   { value: 6, suffix: "+", label: "years shipping React and React Native products" },
   { value: 2, suffix: "×", label: "promoted at ShellLogix in two years" },
 ];
@@ -263,13 +224,11 @@ export const projects: Project[] = [
     summary: "AI nutrition app: meal tracking, food scanning, calorie goals and a community feed.",
     role: "React Native engineer (part-time, remote) in a team of 6.",
     highlights: [
-      "Real-time post creation with Supabase cron jobs, about 40% faster content updates",
-      "Live post updates on a Mercure real-time event system",
-      "ML models for portion detection and AI meal analysis",
+      "Scheduled post publishing with Supabase cron jobs",
+      "AI food scanning and meal analysis, with ML models that recognize food and estimate portions",
       "Subscriptions and promo codes with Apple Pay and Google Pay",
-      "Feature flags for remote rollout",
     ],
-    stack: ["React Native", "TypeScript", "Supabase", "Mercure (SSE)", "Apple Pay", "Google Pay", "Feature flags", "ML models"],
+    stack: ["React Native", "TypeScript", "Supabase", "Apple Pay", "Google Pay", "ML models"],
     links: [
       { label: "App Store", href: "https://apps.apple.com/us/app/nutreva-nutrition-companion/id6746819437" },
       { label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.nuetreva.app" },
@@ -303,14 +262,14 @@ export const projects: Project[] = [
     title: "Saymoji",
     shotKind: "phone",
     shots: ["saymoji-1", "saymoji-2", "saymoji-3", "saymoji-4"],
-    company: "Personal project",
+    company: "Plainkind",
     status: "Live",
     summary:
       "Offline party game: one player explains a secret word with emojis only, and the team guesses on one shared phone.",
     role: "Solo developer.",
     highlights: [
       "Full game loop: team setup, turns, timer, scoring, rounds and win conditions",
-      "Fully offline, with player stats and achievements stored on the device",
+      "Playable offline, with player stats and achievements stored on the device",
       "Searchable emoji picker that auto-bans emojis giving the word away",
       "English, Russian and Armenian UI with device language detection",
     ],
@@ -329,7 +288,7 @@ export const projects: Project[] = [
     status: "Live",
     summary:
       "Armenia's educational competitions platform for grades 1 to 12: registration, competitions, schedules and leaderboards.",
-    role: "Own features on the React web platform end to end, from Figma designs to production release.",
+    role: "Build features for the React web platform, from Figma designs to production release.",
     highlights: [
       "58,000+ students have taken part in Koreez competitions",
       "Competition registration, schedules and leaderboards",
@@ -363,7 +322,7 @@ export const projects: Project[] = [
     status: "Live",
     summary:
       "Free platform where teachers assign homework from ready-made questions, share a link with the class and see results.",
-    role: "Own features on the React web platform end to end, from Figma designs to production release.",
+    role: "Build features for the React web platform, from Figma designs to production release.",
     highlights: [
       "150,000+ ready-made questions for grades 1 to 10",
       "Assign homework to a class in about 2 minutes",
@@ -433,7 +392,6 @@ export const projects: Project[] = [
       "Reusable, responsive React and TypeScript components",
       "Feature flags for remote feature control",
     ],
-    outcome: "About 30% faster rollout and testing cycles",
     stack: ["React", "TypeScript", "Nx monorepo", "Feature flags"],
   },
 

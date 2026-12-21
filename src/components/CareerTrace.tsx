@@ -32,6 +32,10 @@ type Bar = {
   style: { left: string; width: string };
 };
 
+// The promotion row and its legend only exist when a role lists its steps.
+const hasSteps = experiences.some((exp) => exp.steps?.length);
+const rows = hasSteps ? 3 : 2;
+
 const bars: Bar[] = experiences
   .filter((exp) => !exp.independent)
   .reverse()
@@ -41,7 +45,7 @@ const bars: Bar[] = experiences
       label: exp.partTime ? `${exp.company}, part-time` : exp.company,
       href: `#exp-${exp.id}`,
       title: `${exp.title}, ${exp.company} (${exp.period}, ${formatDuration(exp.start, exp.end)})`,
-      row: exp.partTime ? 2 : 0,
+      row: exp.partTime ? rows - 1 : 0,
       kind: exp.partTime ? "side" : "role",
       style: pos(exp.start, exp.end),
     };
@@ -79,7 +83,11 @@ export default function CareerTrace() {
         <span className="card-label">Career timeline</span>
         <span className="trace-legend" aria-hidden="true">
           <span className="legend-swatch legend-role" /> Full-time
-          <span className="legend-swatch legend-step" /> Promotion
+          {hasSteps && (
+            <>
+              <span className="legend-swatch legend-step" /> Promotion
+            </>
+          )}
           <span className="legend-swatch legend-side" /> Part-time
         </span>
       </figcaption>
@@ -92,7 +100,7 @@ export default function CareerTrace() {
               </span>
             ))}
           </div>
-          <ul className="trace-rows">
+          <ul className="trace-rows" style={{ "--rows": rows } as CSSProperties}>
             {bars.map((bar, i) => (
               <li
                 key={bar.key}
