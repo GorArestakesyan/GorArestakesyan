@@ -771,7 +771,7 @@
 
 .trace-rows {
   position: relative;
-  height: calc(3 * var(--row-h) + 2 * var(--row-gap));
+  height: calc(var(--rows) * var(--row-h) + (var(--rows) - 1) * var(--row-gap));
 }
 
 .trace-bar {

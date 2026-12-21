@@ -1,6 +1,6 @@
 <h1 align="center">Gor Arestakesyan</h1>
-<h3 align="center">Software Engineer</h3>
-<p align="center">React, TypeScript, Next.js and React Native. High-performance web and mobile applications, from architecture to release.</p>
+<h3 align="center">Software Engineer | React, React Native &amp; TypeScript</h3>
+<p align="center">I build web and mobile apps from zero to production, including Koreez, Umolyot, Saymoji and Cadastre Mobile.</p>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="28" />
@@ -16,7 +16,7 @@
 
 - 💼 Currently a Software Engineer (Yerevan, Armenia)
 - 🌍 Open to software engineering roles: on-site or hybrid in Armenia, or remote for companies abroad
-- 👨‍💻 All of my projects are available [**here**](https://app.notion.com/p/gorarestakesyan/Gor-Arestakesyan-Portfolio-4248806d33598097b077c3e12f49bd63)
+- 👨‍💻 All of my projects are available [**here**](https://healthy-dry-c27.notion.site/Projects-Portfolio-Gor-Arestakesyan-2b48806d3359802181f2f1c0888d37fe)
 - 📫 How to reach me:
   - **Gmail:** gorarestakesyan0@gmail.com
   - **LinkedIn:** [linkedin.com/in/gor-arestakesyan](https://www.linkedin.com/in/gor-arestakesyan/)
