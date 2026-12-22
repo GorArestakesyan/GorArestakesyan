@@ -69,3 +69,8 @@ export interface Project {
   /** phone: tall store screenshots; web: one desktop browser capture. */
   shotKind?: "phone" | "web";
 }
+
+/** Hero stat card: a number that counts up, or a short phrase. */
+export type Highlight =
+  | { value: number; suffix: string; label: string }
+  | { text: string; label: string };
