@@ -535,6 +535,12 @@
   color: transparent;
 }
 
+.stat-text {
+  font-size: clamp(1.35rem, 2.1vw, 1.7rem);
+  letter-spacing: -0.035em;
+  white-space: nowrap;
+}
+
 .stat-label {
   font-size: 0.9375rem;
   line-height: 1.45;
@@ -671,6 +677,9 @@
   .stat {
     padding: 1.15rem;
     min-height: 9rem;
+  }
+  .stat-text {
+    white-space: normal;
   }
 }
 

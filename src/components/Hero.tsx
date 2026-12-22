@@ -1,20 +1,31 @@
 import { Fragment, type CSSProperties } from "react";
 import { highlights, personalInfo, stack } from "../data/cvData";
+import type { Highlight } from "../types";
 import { trackClick } from "../analytics";
 import CareerTrace from "./CareerTrace";
 import SignalField from "./SignalField";
 import { DownloadIcon, GitHubIcon, LinkedInIcon, MailIcon, PinIcon } from "./Icons";
 import { useCountUp, useLocalTime } from "../hooks/useMotion";
 
-function Stat({ value, suffix, label, i }: (typeof highlights)[number] & { i: number }) {
+function CountUp({ value, suffix }: { value: number; suffix: string }) {
   const { ref, value: shown } = useCountUp<HTMLParagraphElement>(value);
   return (
+    <p className="stat-value" ref={ref}>
+      {shown.toLocaleString("en-US")}
+      <span>{suffix}</span>
+    </p>
+  );
+}
+
+function Stat({ h, i }: { h: Highlight; i: number }) {
+  return (
     <div className="card stat" data-reveal style={{ "--d": i } as CSSProperties}>
-      <p className="stat-value" ref={ref}>
-        {shown.toLocaleString("en-US")}
-        <span>{suffix}</span>
-      </p>
-      <p className="stat-label">{label}</p>
+      {"text" in h ? (
+        <p className="stat-value stat-text">{h.text}</p>
+      ) : (
+        <CountUp value={h.value} suffix={h.suffix} />
+      )}
+      <p className="stat-label">{h.label}</p>
     </div>
   );
 }
@@ -101,7 +112,7 @@ export default function Hero() {
         </div>
 
         {highlights.map((h, i) => (
-          <Stat key={h.label} {...h} i={i} />
+          <Stat key={h.label} h={h} i={i} />
         ))}
 
         <div className="card stack" data-reveal>

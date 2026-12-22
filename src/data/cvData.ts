@@ -2,6 +2,7 @@ import type {
   Experience,
   Project,
   Education,
+  Highlight,
   Contact,
   Language,
   SkillGroup,
@@ -162,9 +163,9 @@ export const languages: Language[] = [
   { name: "Russian", level: "B2" },
 ];
 
-export const highlights = [
+export const highlights: Highlight[] = [
   { value: 1000, suffix: "+", label: "concurrent users on real-time features I optimized" },
-  { value: 4, suffix: "", label: "apps from zero to production" },
+  { text: "End-to-end", label: "led the Koreez app, from architecture and payments to App Store and Google Play release" },
   { value: 6, suffix: "+", label: "years shipping React and React Native products" },
   { value: 2, suffix: "×", label: "promoted at ShellLogix in two years" },
 ];
