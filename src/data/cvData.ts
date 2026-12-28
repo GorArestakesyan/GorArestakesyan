@@ -23,7 +23,7 @@ export const personalInfo = {
     email: "gorarestakesyan0@gmail.com",
     github: "https://github.com/GorArestakesyan",
     portfolio:
-      "https://healthy-dry-c27.notion.site/Projects-Portfolio-Gor-Arestakesyan-2b48806d3359802181f2f1c0888d37fe",
+      "https://app.notion.com/p/gorarestakesyan/Projects-Portfolio-Gor-Arestakesyan-2b48806d3359802181f2f1c0888d37fe",
     linkedin: "https://www.linkedin.com/in/gor-arestakesyan/",
   } satisfies Contact,
 };
