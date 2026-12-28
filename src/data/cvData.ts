@@ -152,9 +152,9 @@ export const skillGroups: SkillGroup[] = [
 ];
 
 export const education: Education[] = [
-  { degree: "Front End Engineering", institution: "Armenian Code Academy (ACA)", period: "2020" },
-  { degree: "Software Development", institution: "InnovaIT School", period: "2019 – 2020" },
-  { degree: "Network Administration", institution: "Yerevan State College of Informatics (YSCI)", period: "2016 – 2019" },
+  { degree: "Front End Engineering", institution: "Armenian Code Academy (ACA)", period: "2021" },
+  { degree: "Software Development", institution: "InnovaIT School", period: "2021" },
+  { degree: "Network Administration", institution: "Yerevan State College of Informatics (YSCI)", period: "2016 – 2020" },
 ];
 
 export const languages: Language[] = [
